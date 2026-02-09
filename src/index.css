@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-attachment: fixed;
+  color: #1f2937; /* Fallback text color */
+}
