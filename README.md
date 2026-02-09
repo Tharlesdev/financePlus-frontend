@@ -1,73 +1,91 @@
-# React + TypeScript + Vite
+# FinancePlus Frontend 💰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-Currently, two official plugins are available:
+O **FinancePlus** é uma aplicação web moderna para gestão financeira pessoal. Desenvolvida com foco em performance e experiência do usuário, permite o controle de receitas e despesas com visualização de dados intuitiva através de gráficos e insights automáticos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Dashboard Interativo**: Visão geral de saldo, receitas e despesas.
+- **Gráficos e Insights**:
+  - Visualização de gastos mensais com gráficos de barras.
+  - Análise de tendências (comparação com o mês anterior).
+  - Identificação automática do mês com maior gasto.
+- **Gestão de Transações**:
+  - Adicionar novas receitas e despesas.
+  - Listagem completa com histórico.
+- **Modo Offline/Local**:
+  - Utiliza **LocalStorage** para persistência de dados (simulando uma API).
+  - Os dados não são perdidos ao recarregar a página.
+- **Design Responsivo**: Interface adaptável para diferentes tamanhos de tela.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias Utilizadas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Core**: [React](https://react.dev/) + [Vite](https://vitejs.dev/)
+- **Linguagem**: [TypeScript](https://www.typescriptlang.org/)
+- **Estilização**: [Tailwind CSS](https://tailwindcss.com/)
+- **Gráficos**: [Recharts](https://recharts.org/)
+- **Ícones**: [Lucide React](https://lucide.dev/)
+- **Gerenciamento de Estado**: Context API (React)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Como Rodar o Projeto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Pré-requisitos
+- Node.js (versão 18 ou superior)
+- npm ou yarn
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Instalação
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/Tharlesdev/financePlus-frontend.git
+cd financePlus-frontend
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Instale as dependências:
+```bash
+npm install
 ```
+
+3. Crie o arquivo de variáveis de ambiente:
+```bash
+cp .env.example .env
+```
+
+4. Execute o servidor de desenvolvimento:
+```bash
+npm run dev
+```
+
+O projeto estará rodando em `http://localhost:5173`.
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+├── components/      # Componentes reutilizáveis (Layout, Sidebar, etc.)
+├── contexts/        # Gerenciamento de estado global (AuthContext)
+├── pages/           # Páginas da aplicação (Dashboard, Transactions, Login)
+├── services/        # Integração com API (inclui Mock Data persistence)
+├── types/           # Definições de tipos TypeScript
+└── assets/          # Imagens e recursos estáticos
+```
+
+## 📝 Próximos Passos
+
+- [ ] Integração com Backend Real (API REST).
+- [ ] Funcionalidade de edição e exclusão de transações.
+- [ ] Filtros avançados por data e categoria.
+- [ ] Modo escuro/claro (Dark Mode).
+
+## 📄 Licença
+
+Este projeto é desenvolvido para fins de estudo e portfólio.
+
+---
+Desenvolvido por [Tharles de Freitas](https://github.com/Tharlesdev)
