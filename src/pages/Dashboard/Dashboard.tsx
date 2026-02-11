@@ -79,7 +79,7 @@ export function Dashboard() {
           value: 0
         };
       }
-      acc[monthKey].value += Number(curr.amount);
+      acc[monthKey].value += Math.abs(Number(curr.amount));
       return acc;
     }, {} as Record<string, { name: string, fullDate: string, value: number }>);
 
